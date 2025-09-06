@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Hello/Goodbye</title>
+  <style>
+    h1 {
+      color: blue; /* Gör texten blå */
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">Hello World</h1>
+  <button onclick="changeText()">Klicka här</button>
+
+  <script>
+    function changeText() {
+      document.getElementById("title").innerText = "Goodbye World";
+    }
+  </script>
+</body>
+</html>
